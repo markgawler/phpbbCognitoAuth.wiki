@@ -2,7 +2,7 @@
 
 This extension is still under development and is not ready for production user.
 
-## Target Abundance 
+## Target Audience
 It is assumed that users of this extension will be familiar with the process of adding removing extensions to phppBB and are familiar with Amazon Web Services (AWS). The configuration of AWS services is beyond the scope of this Wiki, but hints will be added over time.
 
 ## Prerequisites
