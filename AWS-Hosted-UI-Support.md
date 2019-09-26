@@ -13,3 +13,4 @@ Support of the AWS Cognito Hosted UI is being added this allows login with email
 
 ## Unsupported
 * User Registration
+* User Migration 
